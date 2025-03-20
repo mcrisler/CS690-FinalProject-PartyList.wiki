@@ -61,8 +61,16 @@ I will develop a software application that helps Olivia keep track of all of her
 
 **UC5: Edit Guest Dietary Preferences**
 * User selects the "Edit Dietary Preferences" menu option
-* The program displays a new menu with the options "Display RSVP List," "Edit RSVP List," and "Return to Main Menu"
+* The program prompts the user to enter the name of the guest they would like to edit the DP information for
+* The user is then asked to enter the guest's DP (Vegan, Gluten-Free, etc.) or "Exit"
+* User hits enter and the guest DP status is updated on the party list
 
-**UC6: View Guest Head-Count**
+**UC6: Edit Guest Plus-Ones**
+* User selects the "Edit Guest Plus-Ones" menu option
+* The program then prompts the user to enter the first and last name of the guest whose PO status they want to edit
+* The user is then asked to enter "Yes," "No," or "Exit"
+* User hits enter and the guest PO status is updated on the party list
+
+**UC7: View Guest Head-Count**
 * User selects the "Guest Head Count" menu option
 * The program then displays 2 numbers: one for "Confirmed Guest Count" which shows all who responded "Yes" to the RSVP plus the number of plus-ones accounted for, and another for "Potential Guest Count" which takes the first number and adds the number of guests whose RSVP is still "Pending"
