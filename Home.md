@@ -65,4 +65,4 @@ I will develop a software application that helps Olivia keep track of all of her
 
 **UC6: View Guest Head-Count**
 * User selects the "Guest Head Count" menu option
-* The program then displays 2 numbers: one for "Confirmed Guests" which shows all who responded "Yes" to the RSVP, and another for "Potential" which takes the first number and adds the number of guests whose RSVP is still "Pending"
+* The program then displays 2 numbers: one for "Confirmed Guest Count" which shows all who responded "Yes" to the RSVP plus the number of plus-ones accounted for, and another for "Potential Guest Count" which takes the first number and adds the number of guests whose RSVP is still "Pending"
