@@ -39,20 +39,30 @@ I will develop a software application that helps Olivia keep track of all of her
 
 # Use Cases
 
-### UC1: View Complete Party List
+**UC1: View Complete Party List**
 * User selects the "View Party List" menu option 
 * The program displays a table of all the guest's names and information
 
-### UC2: Add a New Guest to the Party List
+**UC2: Add a New Guest to the Party List**
 * User selects the "Add New Guest" menu option
 * The program prompts the user to enter the guest's first and last name
-* User hits enter and the new guest is integrated into the party guest list
+* User hits enter and the new guest is integrated into the party list
 
-### UC3: Check Guest RSVP Requests
+**UC3: Specific Guest Look-Up**
+* User selects the "Search for a Guest" menu option
+* The program then prompts the user to enter the first and last name of the guest they want to view
+* After hitting enter, the program displays all information for the specified guest
+
+**UC4: Edit Guest RSVP Requests**
 * User selects the "Edit RSVP Status" menu option
 * The program prompts the user to enter the name of the guest they would like to edit the RSVP information for
-* The program then prompts the user to enter "Yes" or "No"
+* The program then prompts the user to enter "Yes," "No," or "Exit" (Guests with no input will say "Pending")
+* User hits enter and the guest RSVP status is updated on the party list
 
-### UC4: Check Guest Dietary Preferences
+**UC5: Edit Guest Dietary Preferences**
 * User selects the "Edit Dietary Preferences" menu option
 * The program displays a new menu with the options "Display RSVP List," "Edit RSVP List," and "Return to Main Menu"
+
+**UC6: Guest Head-Counts**
+* User selects the "Guest Head Count" menu option
+* The program then displays 2 numbers: one for "Confirmed Guests" which shows all who responded "Yes" to the RSVP, and another for "Potential" which takes the first number and adds the number of guests whose RSVP is still "Pending"
