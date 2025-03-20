@@ -48,7 +48,7 @@ I will develop a software application that helps Olivia keep track of all of her
 * The program prompts the user to enter the guest's first and last name
 * User hits enter and the new guest is integrated into the party list
 
-**UC3: Specific Guest Look-Up**
+**UC3: Search for a Guest**
 * User selects the "Search for a Guest" menu option
 * The program then prompts the user to enter the first and last name of the guest they want to view
 * After hitting enter, the program displays all information for the specified guest
@@ -63,6 +63,6 @@ I will develop a software application that helps Olivia keep track of all of her
 * User selects the "Edit Dietary Preferences" menu option
 * The program displays a new menu with the options "Display RSVP List," "Edit RSVP List," and "Return to Main Menu"
 
-**UC6: Guest Head-Counts**
+**UC6: View Guest Head-Count**
 * User selects the "Guest Head Count" menu option
 * The program then displays 2 numbers: one for "Confirmed Guests" which shows all who responded "Yes" to the RSVP, and another for "Potential" which takes the first number and adds the number of guests whose RSVP is still "Pending"
