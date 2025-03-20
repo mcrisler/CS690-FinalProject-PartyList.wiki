@@ -36,3 +36,23 @@ Back home, Olivia looks at her scattered notes again. **Some guests confirmed, s
 # Business Requirement
 
 I will develop a software application that helps Olivia keep track of all of her party planning details. This application will integrate the names of the people she invited, those who have or have not RSVPed, those who said they were not attending, the names and head count of plus-ones, and any dietary preferences. These notes will be combined into one seamless application allowing Olivia to quickly and easily access all her party Guests' information and plan accordingly. 
+
+# Use Cases
+
+### UC1: View Complete Party List
+* User selects the "View Party List" menu option 
+* The program displays a table of all the guest's names and information
+
+### UC2: Add a New Guest to the Party List
+* User selects the "Add New Guest" menu option
+* The program prompts the user to enter the guest's first and last name
+* User hits enter and the new guest is integrated into the party guest list
+
+### UC3: Check Guest RSVP Requests
+* User selects the "Edit RSVP Status" menu option
+* The program prompts the user to enter the name of the guest they would like to edit the RSVP information for
+* The program then prompts the user to enter "Yes" or "No"
+
+### UC4: Check Guest Dietary Preferences
+* User selects the "Edit Dietary Preferences" menu option
+* The program displays a new menu with the options "Display RSVP List," "Edit RSVP List," and "Return to Main Menu"
