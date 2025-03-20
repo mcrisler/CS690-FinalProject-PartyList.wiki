@@ -23,13 +23,13 @@ She tries to remember if her cousin is vegetarian or if it’s her coworker’s 
 
  
 
-Afternoon
+### **Afternoon**
 
 After work, Olivia heads to the store to start planning the menu. She realizes she still doesn’t know **how many people are coming**. “Do I need snacks for 10 or 20?” she wonders aloud.
 
  
 
-Evening
+### **Evening**
 
 Back home, Olivia looks at her scattered notes again. **Some guests confirmed, some didn’t, and others are still pending**. She sighs, thinking, “I wish I had a way to track all of this in one place.”
 
