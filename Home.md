@@ -57,6 +57,7 @@ I will develop a software application that helps Olivia track all her party plan
 
 **UC6: Edit Guest Plus-Ones**
 * [FR6: Implement an Edit Guest Plus-One Status Function ](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/7#issue-2947317535)
+* [NFR2: Plus One Function Usability ](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/11#issue-2947357502)
 
 **UC7: View Guest Head-Count**
 * [FR7: Implement a Guest Head Count Function ](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/8#issue-2947326177)
