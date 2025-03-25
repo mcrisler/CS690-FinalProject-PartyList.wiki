@@ -44,16 +44,13 @@ I will develop a software application that helps Olivia track all her party plan
 * [FR2: Allow the User to Edit the Complete List](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/3#issue-2947246546)
 
 **UC2: Add a New Guest to the Party List**
-* [FR3: Create an Add/Remove/Edit Guest Name Menu Option](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/2#issue-2947227925)
+* [FR3: Create an Add New Guest Menu Option](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/2#issue-2947227925)
 
 **UC3: Search for a Guest**
 * [FR4: Implement a Search for Guest Menu Option](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/4#issue-2947263173)
 
-**UC4: Edit Guest RSVP Requests**
-* User selects the "Edit RSVP Status" menu option
-* The program prompts the user to enter the name of the guest they would like to edit the RSVP information for
-* The program then prompts the user to enter "Yes," "No," or "Exit" (Guests with no input will say "Pending")
-* User hits enter and the guest RSVP status is updated on the party list
+**UC4: Edit Guest RSVP Status**
+* [FR5: Edit RSVP Status](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/5#issue-2947287426)
 
 **UC5: Edit Guest Dietary Preferences**
 * User selects the "Edit Dietary Preferences" menu option
