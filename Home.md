@@ -35,7 +35,7 @@ Back home, Olivia looks at her scattered notes again. **Some guests confirmed, s
 
 # Business Requirement
 
-I will develop a software application that helps Olivia track all her party planning details. This application will integrate the names of the people she invited, those who have or have not RSVPed, those who said they were not attending, the names and head count of plus-ones, and any dietary preferences. These notes will be combined into one seamless application allowing Olivia to quickly and easily access all her party Guests' information and plan accordingly. 
+I will develop a software application that helps Olivia track all her party planning details. This application will integrate the names of the people she invited, those who have or have not RSVPed, those who said they were not attending, the names and head count of plus-ones, and any dietary preferences. These notes will be combined into one seamless application, allowing Olivia to quickly and easily access all her party Guests' information and plan accordingly. 
 
 # Use Cases
 
@@ -44,9 +44,7 @@ I will develop a software application that helps Olivia track all her party plan
 
 
 **UC2: Add a New Guest to the Party List**
-* User selects the "Add New Guest" menu option
-* The program prompts the user to enter the guest's first and last name
-* User hits enter and the new guest is integrated into the party list
+* [FR2: Create an Add/Remove/Edit Guest Feature](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/2#issue-2947227925)
 
 **UC3: Search for a Guest**
 * User selects the "Search for a Guest" menu option
