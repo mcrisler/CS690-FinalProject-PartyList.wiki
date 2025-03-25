@@ -40,23 +40,19 @@ I will develop a software application that helps Olivia track all her party plan
 # Use Cases
 
 **UC1: View Complete Party List**
-* [FR1: Create a Centralized Guest Information Function](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/1#issue-2947197855)
-* [FR2: Allow the User to Edit the Complete List](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/3#issue-2947246546)
+* [FR1: Implement a Centralized Guest Information Function](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/1#issue-2947197855)
 
 **UC2: Add a New Guest to the Party List**
-* [FR3: Create an Add New Guest Menu Option](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/2#issue-2947227925)
+* [FR2: Implement an Add New Guest Function](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/2#issue-2947227925)
 
 **UC3: Search for a Guest**
-* [FR4: Implement a Search for Guest Menu Option](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/4#issue-2947263173)
+* [FR3: Implement a Search for Guest Function](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/4#issue-2947263173)
 
 **UC4: Edit Guest RSVP Status**
-* [FR5: Edit RSVP Status](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/5#issue-2947287426)
+* [FR4: Implement an Edit RSVP Status Function](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/5#issue-2947287426)
 
 **UC5: Edit Guest Dietary Preferences**
-* User selects the "Edit Dietary Preferences" menu option
-* The program prompts the user to enter the name of the guest they would like to edit the DP information for
-* The user is then asked to enter the guest's DP (Vegan, Gluten-Free, etc.) or "Exit"
-* User hits enter and the guest DP status is updated on the party list
+* [FR5: Implement an Edit Guest Dietary Preference Function ](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/6#issue-2947309007)
 
 **UC6: Edit Guest Plus-Ones**
 * User selects the "Edit Guest Plus-Ones" menu option
