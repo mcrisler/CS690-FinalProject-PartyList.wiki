@@ -40,9 +40,8 @@ I will develop a software application that helps Olivia track all her party plan
 # Use Cases
 
 **UC1: View Complete Party List**
-[FR1: Centralized Guest Information Function](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/1#issue-2947197855)
-* User selects the "View Party List" menu option 
-* The program displays a table of all the guests' names and information
+* [FR1: Create a Centralized Guest Information Function](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/1#issue-2947197855)
+
 
 **UC2: Add a New Guest to the Party List**
 * User selects the "Add New Guest" menu option
