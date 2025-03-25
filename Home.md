@@ -47,9 +47,7 @@ I will develop a software application that helps Olivia track all her party plan
 * [FR3: Create an Add/Remove/Edit Guest Name Menu Option](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/2#issue-2947227925)
 
 **UC3: Search for a Guest**
-* User selects the "Search for a Guest" menu option
-* The program then prompts the user to enter the first and last name of the guest they want to view
-* After hitting enter, the program displays all information for the specified guest
+* [FR4: Implement a Search for Guest Menu Option](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/4#issue-2947263173)
 
 **UC4: Edit Guest RSVP Requests**
 * User selects the "Edit RSVP Status" menu option
