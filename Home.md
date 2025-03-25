@@ -35,12 +35,12 @@ Back home, Olivia looks at her scattered notes again. **Some guests confirmed, s
 
 # Business Requirement
 
-I will develop a software application that helps Olivia keep track of all of her party planning details. This application will integrate the names of the people she invited, those who have or have not RSVPed, those who said they were not attending, the names and head count of plus-ones, and any dietary preferences. These notes will be combined into one seamless application allowing Olivia to quickly and easily access all her party Guests' information and plan accordingly. 
+I will develop a software application that helps Olivia track all her party planning details. This application will integrate the names of the people she invited, those who have or have not RSVPed, those who said they were not attending, the names and head count of plus-ones, and any dietary preferences. These notes will be combined into one seamless application allowing Olivia to quickly and easily access all her party Guests' information and plan accordingly. 
 
 # Use Cases
 
 **UC1: View Complete Party List**
-* FR1: Centralized Guest Information
+[FR1: Centralized Guest Information Function](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/1#issue-2947197855)
 * User selects the "View Party List" menu option 
 * The program displays a table of all the guests' names and information
 
