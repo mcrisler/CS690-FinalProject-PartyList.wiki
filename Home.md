@@ -40,8 +40,9 @@ I will develop a software application that helps Olivia keep track of all of her
 # Use Cases
 
 **UC1: View Complete Party List**
+* FR1: Centralized Guest Information
 * User selects the "View Party List" menu option 
-* The program displays a table of all the guest's names and information
+* The program displays a table of all the guests' names and information
 
 **UC2: Add a New Guest to the Party List**
 * User selects the "Add New Guest" menu option
