@@ -55,11 +55,10 @@ I will develop a software application that helps Olivia track all her party plan
 * [FR5: Implement an Edit Guest Dietary Preference Function ](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/6#issue-2947309007)
 
 **UC6: Edit Guest Plus-Ones**
-* User selects the "Edit Guest Plus-Ones" menu option
-* The program then prompts the user to enter the first and last name of the guest whose PO status they want to edit
-* The user is then asked to enter "Yes," "No," or "Exit"
-* User hits enter and the guest PO status is updated on the party list
+* [FR6: Implement an Edit Guest Plus-One Status Function ](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/7#issue-2947317535)
 
 **UC7: View Guest Head-Count**
-* User selects the "Guest Head Count" menu option
-* The program then displays 2 numbers: one for "Confirmed Guest Count" which shows all who responded "Yes" to the RSVP plus the number of plus-ones accounted for, and another for "Potential Guest Count" which takes the first number and adds the number of guests whose RSVP is still "Pending"
+* [FR7: Implement a Guest Head Count Function ](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/8#issue-2947326177)
+
+**UC8: Download Complete Party List**
+* [FR8: Implement a Download List Function ](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/9#issue-2947330665)
