@@ -41,6 +41,7 @@ I will develop a software application that helps Olivia track all her party plan
 
 **UC1: View Complete Party List**
 * [FR1: Implement a Centralized Guest Information Function](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/1#issue-2947197855)
+* [NFR1: Party List Readability](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/10#issue-2947347195)
 
 **UC2: Add a New Guest to the Party List**
 * [FR2: Implement an Add New Guest Function](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/2#issue-2947227925)
