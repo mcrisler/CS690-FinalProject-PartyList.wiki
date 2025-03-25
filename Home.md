@@ -44,7 +44,7 @@ I will develop a software application that helps Olivia track all her party plan
 * [FR2: Allow the User to Edit the Complete List](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/3#issue-2947246546)
 
 **UC2: Add a New Guest to the Party List**
-* [FR3: Create an Add/Remove/Edit Guest Feature](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/2#issue-2947227925)
+* [FR3: Create an Add/Remove/Edit Guest Name Menu Option](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/2#issue-2947227925)
 
 **UC3: Search for a Guest**
 * User selects the "Search for a Guest" menu option
