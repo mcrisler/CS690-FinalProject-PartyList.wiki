@@ -64,3 +64,4 @@ I will develop a software application that helps Olivia track all her party plan
 
 **UC8: Download Complete Party List**
 * [FR8: Implement a Download List Function ](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/9#issue-2947330665)
+* [NFR3: Readable and Organized Downloadable Party List File ](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/12#issue-2947368432)
