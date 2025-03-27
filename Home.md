@@ -39,29 +39,21 @@ I will develop a software application that helps Olivia track all her party plan
 
 # Use Cases
 
-**UC1: View Complete Party List**
+**UC1: View Complete Party List and List Edit Options**
 * [FR1: A user will open the program and be able to see the complete party list and editor options](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/1#issue-2947197855)
 * [NFR1: The party list needs to be well-organized and readable](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/10#issue-2947347195)
 
 **UC2: Add a New Guest to the Party List**
-* [FR2: A user will enter a first and last name of a guest they want to add to the list](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/2#issue-2947227925)
+* [FR2: A user will be prompted to enter the new guest's name and information](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/2#issue-2947227925)
 
-**UC3: Search for a Guest**
-* [FR3: A user will enter a name of a guest whose information they want to find independently](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/4#issue-2947263173)
+**UC3: Edit Guest Information**
+* [FR3: A user will be asked to enter the name of the guest they want to edit the information for](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/4#issue-2947263173)
 
 **UC4: Edit Guest RSVP Status**
-* [FR4: A user will be able to edit the RSVP status of all guests found on the party list](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/5#issue-2947287426)
+* [FR4: A user will be asked to reply "yes," "no," or "N/A" for the "RSVP Status" column](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/5#issue-2947287426)
 
 **UC5: Edit Guest Dietary Preferences**
-* [FR5: A user will be able to edit the DP for all guests found on the party list](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/6#issue-2947309007)
+* [FR5: A user will be asked to reply with which, if any, dietary preference the guest has](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/6#issue-2947309007)
 
 **UC6: Edit Guest Plus-Ones**
-* [FR6: Implement an Edit Guest Plus-One Status Function ](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/7#issue-2947317535)
-* [NFR2: Plus One Function Usability ](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/11#issue-2947357502)
-
-**UC7: View Guest Head-Count**
-* [FR7: Implement a Guest Head Count Function ](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/8#issue-2947326177)
-
-**UC8: Download Complete Party List**
-* [FR8: Implement a Download List Function ](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/9#issue-2947330665)
-* [NFR3: Readable and Organized Downloadable Party List File ](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/12#issue-2947368432)
+* [FR6: A user will be asked to enter "yes," "no," or "N/A" for the guest's Plus-One Status](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/7#issue-2947317535)
