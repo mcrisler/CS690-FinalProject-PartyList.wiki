@@ -40,20 +40,20 @@ I will develop a software application that helps Olivia track all her party plan
 # Use Cases
 
 **UC1: View Complete Party List**
-* [FR1: Implement a Centralized Guest Information Function](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/1#issue-2947197855)
-* [NFR1: Party List Readability](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/10#issue-2947347195)
+* [FR1: A user will open the program and be able to see the complete party list and editor options](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/1#issue-2947197855)
+* [NFR1: The party list needs to be well-organized and readable](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/10#issue-2947347195)
 
 **UC2: Add a New Guest to the Party List**
-* [FR2: Implement an Add New Guest Function](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/2#issue-2947227925)
+* [FR2: A user will enter a first and last name of a guest they want to add to the list](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/2#issue-2947227925)
 
 **UC3: Search for a Guest**
-* [FR3: Implement a Search for Guest Function](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/4#issue-2947263173)
+* [FR3: A user will enter a name of a guest whose information they want to find independently](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/4#issue-2947263173)
 
 **UC4: Edit Guest RSVP Status**
-* [FR4: Implement an Edit RSVP Status Function](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/5#issue-2947287426)
+* [FR4: A user will be able to edit the RSVP status of all guests found on the party list](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/5#issue-2947287426)
 
 **UC5: Edit Guest Dietary Preferences**
-* [FR5: Implement an Edit Guest Dietary Preference Function ](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/6#issue-2947309007)
+* [FR5: A user will be able to edit the DP for all guests found on the party list](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/6#issue-2947309007)
 
 **UC6: Edit Guest Plus-Ones**
 * [FR6: Implement an Edit Guest Plus-One Status Function ](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/7#issue-2947317535)
