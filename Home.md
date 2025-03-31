@@ -41,7 +41,6 @@ I will develop a software application that helps Olivia track all her party plan
 
 **UC1: View Complete Party List and List Edit Options**
 * [FR1: A user will open the program and be able to see the complete party list and editor options](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/1#issue-2947197855)
-* [NFR1: The party list needs to be well-organized and readable](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/10#issue-2947347195)
 
 **UC2: Add a New Guest to the Party List**
 * [FR2: A user will be prompted to enter the new guest's name and information](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/2#issue-2947227925)
@@ -57,3 +56,6 @@ I will develop a software application that helps Olivia track all her party plan
 
 **UC6: Edit Guest Plus-Ones**
 * [FR6: A user will be asked to enter "yes," "no," or "N/A" for the guest's Plus-One Status](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/7#issue-2947317535)
+
+# Non-Functional Requirements
+* [NFR1: The party list needs to be well-organized and readable](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/10#issue-2947347195)
