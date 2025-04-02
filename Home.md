@@ -39,8 +39,8 @@ I will develop a software application that helps Olivia track all her party plan
 
 # Use Cases
 
-**UC1: View Complete Party List and List Edit Options**
-* FR1: [A user will open the program and be able to see the complete party list and editor options](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/1#issue-2947197855)
+**UC1: View Complete Party List**
+* FR1: [A user will have the ability to select a menu option to view the complete party list](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/1#issue-2947197855)
 
 **UC2: Add a New Guest to the Party List**
 * FR2: [A user will be prompted to enter the new guest's name and information](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/2#issue-2947227925)
