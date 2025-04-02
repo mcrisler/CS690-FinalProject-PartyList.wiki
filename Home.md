@@ -59,3 +59,4 @@ I will develop a software application that helps Olivia track all her party plan
 
 # Non-Functional Requirements
 * NFR1: [The party list needs to be well-organized and readable](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/10#issue-2947347195)
+* NFR2: The party list should be scalable
