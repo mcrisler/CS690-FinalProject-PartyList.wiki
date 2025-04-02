@@ -47,14 +47,8 @@ I will develop a software application that helps Olivia track all her party plan
 
 **UC3: Edit Guest Information**
 * FR3: [A user will be asked to enter the name of the guest they want to edit the information for](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/4#issue-2947263173)
-
-**UC4: Edit Guest RSVP Status**
 * FR4: [A user will be asked to reply "yes," "no," or "N/A" for the "RSVP Status" column](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/5#issue-2947287426)
-
-**UC5: Edit Guest Dietary Preferences**
 * FR5: [A user will be asked to reply with which, if any, dietary preference the guest has](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/6#issue-2947309007)
-
-**UC6: Edit Guest Plus-Ones**
 * FR6: [A user will be asked to enter "yes," "no," or "N/A" for the guest's Plus-One Status](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/7#issue-2947317535)
 
 # Non-Functional Requirements
