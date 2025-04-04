@@ -39,17 +39,14 @@ I will develop a software application that helps Olivia track all her party plan
 
 # Use Cases
 
-**UC1: View Complete Party List**
-* FR1: [A user will have the ability to select a menu option to view the complete party list](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/1#issue-2947197855)
+**UC1: Add a New Guest to the Party List**
+* FR1: [A user will be prompted to enter the new guest's name and information](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/2#issue-2947227925)
 
-**UC2: Add a New Guest to the Party List**
-* FR2: [A user will be prompted to enter the new guest's name and information](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/2#issue-2947227925)
-
-**UC3: Edit Guest Information**
-* FR3: [A user will be asked to enter the name of the guest they want to edit the information for](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/4#issue-2947263173)
-* FR4: [A user will be asked to reply "yes," "no," or "N/A" for the "RSVP Status" column](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/5#issue-2947287426)
-* FR5: [A user will be asked to reply with which, if any, dietary preference the guest has](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/6#issue-2947309007)
-* FR6: [A user will be asked to enter "yes," "no," or "N/A" for the guest's Plus-One Status](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/7#issue-2947317535)
+**UC2: Edit Guest Information**
+* FR2: [A user will be asked to enter the name of the guest they want to edit the information for](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/4#issue-2947263173)
+* FR3: [A user will be asked to reply "yes," "no," or "N/A" for the "RSVP Status" column](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/5#issue-2947287426)
+* FR4: [A user will be asked to reply with which, if any, dietary preference the guest has](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/6#issue-2947309007)
+* FR5: [A user will be asked to enter "yes," "no," or "N/A" for the guest's Plus-One Status](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/7#issue-2947317535)
 
 # Non-Functional Requirements
 * NFR1: [The party list needs to be well-organized and readable](https://github.com/mcrisler/CS690-FinalProject-PartyList/issues/10#issue-2947347195)
