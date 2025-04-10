@@ -1,12 +1,13 @@
 This document is about how to replicate the development environment for this project.
 
-###SDKs & Tools
+### SDKs & Tools
 * Install .NET SDK Version 8 from the official page [.NET SDK](https://dotnet.microsoft.com/en-us/download/visual-studio-sdks) or through packages in your Linux distro
 * Install Git from the official page Git [GIT](https://git-scm.com/) or through packages in your Linux distro
 
-###Clone the repository in your local
+### Clone the repository in your local
 * Run the following command to clone it in your local
-git clone * https://github.com/hergin/CS690-BusShuttleProject
+git clone 
+     * https://github.com/hergin/CS690-BusShuttleProject
 Testing
 CD into the solution folder
 cd BusShuttleProject
