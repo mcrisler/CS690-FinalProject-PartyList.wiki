@@ -17,7 +17,7 @@ git clone
 
 ### Running
 * Go inside the project directory
-     * `cd PartyListProject' -  Change directory into solution
+     * `cd PartyListProject` -  Change directory into solution
      * `cd PartyList` - Change directory into project
      * `dotnet run`
 
