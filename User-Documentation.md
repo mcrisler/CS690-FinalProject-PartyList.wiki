@@ -11,6 +11,8 @@ This document is to show how to run and use a running application.
      * ![image](https://github.com/user-attachments/assets/54353116-0144-4eb9-ba50-41ff9eda6bef)
 * Select `Add New Guest` mode to add a new person to the party list
      * Enter first and last name
-     * ![image](https://github.com/user-attachments/assets/c46a7367-41a2-4315-a263-4d159e4f4298)
-     * Enter RSVP status 
-     * NOTICE - If they haven't RSVPed, leave blank, and the program will fill all three columns with `---` ('Second Person' in first image). If you enter no, the program will fill all three columns with `no` ('Fifth Person' in first image).
+     * Enter RSVP Status
+     * Enter Dietary Preference
+     * Enter Plus-One Status
+     * ![image](https://github.com/user-attachments/assets/1fd650ad-8c2a-4bb9-80fc-9e1bd11aca6e)
+     * NOTICE - If they haven't RSVPed, leave blank, and the program will fill all three columns with `---` (As shown with 'Second Person' in first image). If you enter no to RSVP, the program will fill all three columns with `no` (As shown with 'Fifth Person' in first image). If you enter yes to RSVP but do not know the answer for the next columns, press `ENTER` and they will be filled with `---`.
