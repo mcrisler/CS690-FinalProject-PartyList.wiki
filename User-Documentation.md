@@ -10,5 +10,7 @@ This document is to show how to run and use a running application.
 * You will then be prompted to select 1 of the 4 modes 
      * ![image](https://github.com/user-attachments/assets/54353116-0144-4eb9-ba50-41ff9eda6bef)
 * Select `Add New Guest` mode to add a new person to the party list
-     * You will be prompted to enter the first and last name of the person you would like to add
+     * Enter first and last name
      * ![image](https://github.com/user-attachments/assets/c46a7367-41a2-4315-a263-4d159e4f4298)
+     * Enter RSVP status 
+     * NOTICE - If they haven't RSVPed, leave blank, and the program will fill all three columns with `---`. If you enter no, the program will fill all three columns with `no`.
