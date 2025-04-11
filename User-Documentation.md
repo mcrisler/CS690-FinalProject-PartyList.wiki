@@ -13,4 +13,4 @@ This document is to show how to run and use a running application.
      * Enter first and last name
      * ![image](https://github.com/user-attachments/assets/c46a7367-41a2-4315-a263-4d159e4f4298)
      * Enter RSVP status 
-     * NOTICE - If they haven't RSVPed, leave blank, and the program will fill all three columns with `---`. If you enter no, the program will fill all three columns with `no`.
+     * NOTICE - If they haven't RSVPed, leave blank, and the program will fill all three columns with `---` ('Second Person' in first image). If you enter no, the program will fill all three columns with `no` ('Fifth Person' in first image).
