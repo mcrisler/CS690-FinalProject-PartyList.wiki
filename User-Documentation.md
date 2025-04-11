@@ -5,6 +5,7 @@ This document is to show how to run and use a running application.
 
 ### Usage
 * First, the Party List will be displayed
+
 ![image](https://github.com/user-attachments/assets/32763623-54b1-4b32-9ea4-73afff2c4b4b)
 
 * You will then be prompted to select 1 of 4 modes 
