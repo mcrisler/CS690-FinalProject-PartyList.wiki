@@ -4,31 +4,64 @@ This document is to show how to run and use a running application.
 * You can follow the steps in the [deployment documentation](https://github.com/mcrisler/CS690-FinalProject-PartyList/wiki/Deployment-Documentation) to see how to run the application locally.
 
 ### Usage
-* You will first see the up-to-date `Party List`
+* First, the Party List will be displayed
 ![image](https://github.com/user-attachments/assets/32763623-54b1-4b32-9ea4-73afff2c4b4b)
 
-* You will then be prompted to select 1 of the 4 modes 
+* You will then be prompted to select 1 of 4 modes 
      * ![image](https://github.com/user-attachments/assets/54353116-0144-4eb9-ba50-41ff9eda6bef)
-* Select `Add New Guest` mode to add a new person to the party list
+* Select `Add New Guest` mode to add a new guest to the Party List
      * Enter first and last name
      * Enter RSVP Status
      * Enter Dietary Preference
      * Enter Plus-One Status
      * ![image](https://github.com/user-attachments/assets/1fd650ad-8c2a-4bb9-80fc-9e1bd11aca6e)
-     * NOTICE - If they haven't RSVPed, leave blank, and the program will fill all three columns with `---` (As shown with 'Second Person' in first image). If you enter no to RSVP, the program will fill all three columns with `no` (As shown with 'Fifth Person' in first image). If you enter yes to RSVP but do not know the answer for the next columns, leave them blank, and they will be filled with `---`.
+     * NOTICE - If they haven't RSVPed, leave blank, and the program will fill all three columns with `---` (as shown with 'Second Person' in first image). If you enter 'no' to RSVP, the program will fill all three columns with `no` (as shown with 'Fifth Person' in first image). If you enter 'yes' to RSVP but do not know the answer for the next columns, leave them blank, and they will be filled with `---`.
      * Select either `Add Another Guest` or `DONE` to return to the main menu
      * ![image](https://github.com/user-attachments/assets/f07e5cb3-3f68-44d2-b372-78ee792fff78)
-     * Party List will add any new guest(s) and their info provided
+     * The program will add any new guest(s) and their info provided to the Party List
      * ![image](https://github.com/user-attachments/assets/2e679cd0-c21a-4188-88c9-749972b4ab4a)
 
-* Select `Edit Guest` to edit info for any guest in the list
+* Select `Edit Guest` to edit info for any guest in the Party List
      * ![image](https://github.com/user-attachments/assets/f31029b4-9cc2-4c91-a046-7c7eef702abf)
      * Enter first and last name
-                * If name is found, program will display all current information
+     * NOTICE - If the guest is not found in the Party List, you will be prompted to try again
+     * If the guest is found in the Party List, their current info will be displayed
+     * Enter updated RSVP Status (Re-enter same answer if no change)
+     * Enter updated Dietary Preference (Re-enter same answer if no change)
+     * Enter updated Plus-One Status (Re-enter same answer if no change)
+     * ![sevenproj](https://github.com/user-attachments/assets/5daddc0a-4265-4808-ac49-7c2b2cc56af3)
+     * Select either `Edit Another Guest` or `DONE` to return to the main menu
+     * ![image](https://github.com/user-attachments/assets/8eb386fa-d05b-4ac2-9f04-671f24a0e1a1)
+     * The program will update any edited guest(s) info in the Party List
+     * ![image](https://github.com/user-attachments/assets/e391efac-4cff-4c88-9678-8aeb280b2544)
+
+* Select `Remove Guest` to delete a guest from the list
+     * ![image](https://github.com/user-attachments/assets/da6dd8d6-d189-4ce1-89ad-9daaabcbe61d)
+     * Enter guest first and last name
+     * NOTICE - If the name is not found in the Party List, you will be prompted to try again
+     * ![image](https://github.com/user-attachments/assets/bde5ccda-ca1d-44b2-a775-a284a1d6c33a)
+     * Select either `Remove Another Guest` or `DONE` to return to the main menu
+     * ![image](https://github.com/user-attachments/assets/cf617b9f-9164-48cf-8e6a-cb5d71b2f3ca)
+     * Program will remove the guest(s) and their info from the Party List
+     * ![image](https://github.com/user-attachments/assets/024d4a03-4dd5-43b8-9b5d-c2ff0ab5cfed)
+
+* Select `EXIT` to close the Party List and end the program
+     * ![image](https://github.com/user-attachments/assets/f5b5a44e-930f-48bf-ab91-540d12a17f75)
+     * The program will close the Party List
+     * ![image](https://github.com/user-attachments/assets/5e6c4719-641e-4c53-b063-e3fea0853e61)
 
 
-     * Enter RSVP Status
-     * Enter Dietary Preference
-     * Enter Plus-One Status
-     * NOTICE - If the name is not found in the party list, you will be prompted to try again
+
+
+
+
+
+
+
+
+
+
+
+
+
 
