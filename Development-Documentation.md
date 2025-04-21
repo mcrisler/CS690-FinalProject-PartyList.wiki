@@ -5,20 +5,20 @@ This document is about how to replicate the development environment for this pro
 * Install Git from the official page Git [GIT](https://git-scm.com/) or through packages in your Linux distro
 
 ### Clone the repository in your local
-* Run the following command to clone it in your local
+* Run the following command to clone it in your local environment
 git clone 
      * `https://github.com/mcrisler/CS690-FinalProject-PartyList.git`
 
 ### Testing
-* Change the directory into the solution folder
-     * `cd PartyListProject`
+* Change the directory to the solution folder
+     * `cd PartyListProject.1`
 * Run the test command
-     * `dotnet test` - If the tests are passing, you successfully have the development environment.
+     * `dotnet test` - If the tests pass, you have successfully set up the development environment.
 
 ### Running
 * Go inside the project directory
-     * `cd PartyListProject` -  Change directory into solution
-     * `cd PartyList` - Change directory into project
+     * `cd PartyListProject.1` -  Change directory into the solution
+     * `cd PartyList` - Change directory into the project
      * `dotnet run`
 
 ### Development
