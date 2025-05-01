@@ -21,10 +21,10 @@
      * Dietary Preference
      * Plus-One Status
      * Example of adding a new guest:
-     * ![image](https://github.com/user-attachments/assets/1fd650ad-8c2a-4bb9-80fc-9e1bd11aca6e)
+     * ![image](https://github.com/user-attachments/assets/275f36dd-f893-49a8-a35d-69c0e2eeaba6)
      * **NOTICE** - If they haven't RSVPed, leave blank, and the program will fill all three columns with `---` (as shown with 'Second Person' in first image). If you enter 'no' to RSVP, the program will fill all three columns with `no` (as shown with 'Fifth Person' in the first image). If you enter 'yes' to RSVP but do not know the answer for the next columns, leave them blank, and they will be filled with `---`.
 * After entering the new guest information, you will be asked to select either `Add Another Guest` or `DONE` to return to the main menu
-* ![image](https://github.com/user-attachments/assets/f07e5cb3-3f68-44d2-b372-78ee792fff78)
+* ![image](https://github.com/user-attachments/assets/1af7358e-e78f-4a9c-973a-c2fe144a7cac)
 * Once you return to the main menu, you will be able to see the new guest(s) and their information on the Party List
 * ![image](https://github.com/user-attachments/assets/d94078c1-8fbc-463f-8cfb-a9110a4e2aec)
 
