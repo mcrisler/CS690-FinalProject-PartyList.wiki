@@ -9,12 +9,10 @@
 * After successfully launching the PartyList, you will see the complete party list along with the 4 menu options:
 * ![image](https://github.com/user-attachments/assets/32763623-54b1-4b32-9ea4-73afff2c4b4b)
 
-* You can then select one of the 4 menu options: 
-* ![image](https://github.com/user-attachments/assets/54353116-0144-4eb9-ba50-41ff9eda6bef)
-
 ## Add New Guest
 **Follow these steps to add a new guest to the Party List:**
 * First, select the `Add New Guest` menu option
+* ![image](https://github.com/user-attachments/assets/54353116-0144-4eb9-ba50-41ff9eda6bef)
 * From here, you will be prompted to enter the following information for the new guest:
      * First and Last Name
      * RSVP Status
