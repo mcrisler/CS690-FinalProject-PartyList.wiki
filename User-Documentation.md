@@ -5,9 +5,8 @@
 ### Running the PartyList Application
 * If you need help figuring out how to run PartyList locally, simply navigate to the [deployment documentation](https://github.com/mcrisler/CS690-FinalProject-PartyList/wiki/Deployment-Documentation) to see a step-by-step guide.
 
-### Usage
-* First, the Party List will be displayed
-
+## Main Menu
+* After successfully launching the PartyList, you will see the complete party list along with the 4 menu options:
 ![image](https://github.com/user-attachments/assets/32763623-54b1-4b32-9ea4-73afff2c4b4b)
 
 * You will then be prompted to select 1 of 4 modes 
