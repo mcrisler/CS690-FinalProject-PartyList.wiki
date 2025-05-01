@@ -13,7 +13,8 @@
 * ![image](https://github.com/user-attachments/assets/54353116-0144-4eb9-ba50-41ff9eda6bef)
 
 ## Add New Guest
-* To add someone new to the Party List, select the `Add New Guest` menu option
+**Follow these steps to add a new guest to the Party List:**
+* First, select the `Add New Guest` menu option
 * From here, you will be prompted to enter the following information for the new guest:
      * First and Last Name
      * RSVP Status
@@ -28,7 +29,8 @@
 * ![image](https://github.com/user-attachments/assets/2e679cd0-c21a-4188-88c9-749972b4ab4a)
 
 ## Edit Guest
-* To edit the information of a current guest on the Party List, select the `Edit Guest` menu option
+**Follow these steps to edit the information of a current guest on the Party List:**
+* First, select the `Edit Guest` menu option
      * ![image](https://github.com/user-attachments/assets/f31029b4-9cc2-4c91-a046-7c7eef702abf)
      * Enter first and last name
      * NOTICE - If the guest is not found in the Party List, you will be prompted to try again
