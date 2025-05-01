@@ -13,4 +13,4 @@ This document is for a semi-technical person to run and maintain the application
 * Run the following command in your terminal
      * `dotnet PartyList.dll` or `dotnet ./PartyList.dll`
      * You should then be on the main menu of the application:
-     * ![firstproj](https://github.com/user-attachments/assets/d287a3ed-c0c6-41a5-92cd-9dd3030bb074)
+       ![firstproj](https://github.com/user-attachments/assets/d287a3ed-c0c6-41a5-92cd-9dd3030bb074)
