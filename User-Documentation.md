@@ -1,4 +1,4 @@
-# PartyList User Guide 
+# PartyList v2.0.1 User Guide 
 **Welcome to PartyList! Effortlessly manage your party's guest list, track RSVPs, plus-ones, and dietary needs — let us handle the logistics, so you can focus on the fun of throwing an unforgettable party!**
 
 ## Getting Started with PartyList
