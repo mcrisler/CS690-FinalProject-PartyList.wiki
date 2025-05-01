@@ -1,7 +1,8 @@
-# User Documentation for Party List
+# PartyList User Documentation 
 Welcome to PartyList! Effortlessly manage your guest list, track RSVPs, plus-ones, and dietary needs — let us handle the logistics, so you can focus on the fun of throwing an unforgettable party!
 
-### Run the application
+# User Guide
+### Running the PartyList Application
 * You can follow the steps in the [deployment documentation](https://github.com/mcrisler/CS690-FinalProject-PartyList/wiki/Deployment-Documentation) to see how to run the application locally.
 
 ### Usage
