@@ -25,7 +25,7 @@
      * **NOTICE** - If they haven't RSVPed, leave blank, and the program will fill all three columns with `---` (as shown with 'Second Person' in first image). If you enter 'no' to RSVP, the program will fill all three columns with `no` (as shown with 'Fifth Person' in the first image). If you enter 'yes' to RSVP but do not know the answer for the next columns, leave them blank, and they will be filled with `---`.
 * After entering the new guest information, you will be asked to select either `Add Another Guest` or `DONE` to return to the main menu
 * ![image](https://github.com/user-attachments/assets/f07e5cb3-3f68-44d2-b372-78ee792fff78)
-* Once you return to the main menu, you will be able to see the new guest and their information in the Party List
+* Once you return to the main menu, you will be able to see the new guest(s) and their information on the Party List
 * ![image](https://github.com/user-attachments/assets/2e679cd0-c21a-4188-88c9-749972b4ab4a)
 
 ## Edit Guest
@@ -36,15 +36,16 @@
      * **NOTICE** - If the guest is not found in the Party List, you will be prompted to try again
 * If the guest is found in the Party List, their current information will be displayed:
 * ![image](https://github.com/user-attachments/assets/f48b9a29-48b3-433e-86a8-ab23e972c669)
+* From here, you will be prompted to enter the following information:
+     * Updated RSVP Status (Re-enter same answer if no change)
+     * Updated Dietary Preference (Re-enter same answer if no change)
+     * Updated Plus-One Status (Re-enter same answer if no change)
+     * ![image](https://github.com/user-attachments/assets/8cb45849-27b0-453a-90c5-819816dedad9)
+* After entering all the information, you will be prompted to select either `Edit Another Guest` or `DONE` to return to the main menu
+     * ![image](https://github.com/user-attachments/assets/24a3e57b-3ad0-47aa-9327-87321a28beeb)
+* Once you return to the main menu, you will be able to see the updated guest(s) and their information on the Party List
+     * ![image](https://github.com/user-attachments/assets/d0097ff4-2011-47fa-9e6c-0f88b1e1ede0)
 
-     * Enter updated RSVP Status (Re-enter same answer if no change)
-     * Enter updated Dietary Preference (Re-enter same answer if no change)
-     * Enter updated Plus-One Status (Re-enter same answer if no change)
-     * ![sevenproj](https://github.com/user-attachments/assets/5daddc0a-4265-4808-ac49-7c2b2cc56af3)
-     * Select either `Edit Another Guest` or `DONE` to return to the main menu
-     * ![image](https://github.com/user-attachments/assets/8eb386fa-d05b-4ac2-9f04-671f24a0e1a1)
-     * The program will update any edited guest(s) info in the Party List
-     * ![image](https://github.com/user-attachments/assets/e391efac-4cff-4c88-9678-8aeb280b2544)
 
 * Select `Remove Guest` to delete a guest from the list
      * ![image](https://github.com/user-attachments/assets/da6dd8d6-d189-4ce1-89ad-9daaabcbe61d)
