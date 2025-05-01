@@ -1,4 +1,4 @@
-This document is about how to replicate the development environment for this project.
+This document is about how to replicate the development environment for this project
 
 ### SDKs & Tools
 * Install .NET SDK Version 8 from the official page [.NET SDK](https://dotnet.microsoft.com/en-us/download/visual-studio-sdks) or through packages in your Linux distro
@@ -13,7 +13,10 @@ git clone
 * Change the directory to the solution folder
      * `cd PartyListProject.1`
 * Run the test command
-     * `dotnet test` - If the tests pass, you have successfully set up the development environment.
+     * `dotnet test` - If the tests pass, you have successfully set up the development environment
+     * A successful test should look like this:
+     * ![image](https://github.com/user-attachments/assets/79b87ac2-3c45-41b7-81cc-f4f1b357e375)
+
 
 ### Running
 * Go inside the project directory
