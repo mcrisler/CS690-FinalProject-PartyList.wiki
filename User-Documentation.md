@@ -52,11 +52,11 @@
      * ![image](https://github.com/user-attachments/assets/da6dd8d6-d189-4ce1-89ad-9daaabcbe61d)
 * From here, you will be prompted to enter the guest's first and last name:
      * NOTICE - If the name is not found in the Party List, you will be prompted to re-enter their name
-     * ![image](https://github.com/user-attachments/assets/bde5ccda-ca1d-44b2-a775-a284a1d6c33a)
+     * ![image](https://github.com/user-attachments/assets/05d0a286-e489-495d-9deb-b06e069325fc)
 * After entering the guest's name, you will be prompted to select either `Remove Another Guest` or `DONE` to return to the main menu
-     * ![image](https://github.com/user-attachments/assets/cf617b9f-9164-48cf-8e6a-cb5d71b2f3ca)
-* Once you return to the main menu, you will see the guest(s) you entered and their information have been removed from the Party List
-     * ![image](https://github.com/user-attachments/assets/024d4a03-4dd5-43b8-9b5d-c2ff0ab5cfed)
+     * ![image](https://github.com/user-attachments/assets/be91062f-fffb-4b2d-b8db-8fdc626f9106)
+* Once you return to the main menu, you will see the guest(s) you entered, and their information has been removed from the Party List
+     * ![image](https://github.com/user-attachments/assets/8ba494c8-7bbf-431d-a20f-f3ca512ab66a)
 
 ## Exit PartyList
 **Follow this step to exit the PartyList application:**
