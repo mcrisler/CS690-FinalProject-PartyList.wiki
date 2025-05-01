@@ -1,7 +1,7 @@
 This document is for a semi-technical person to run and maintain the application.
 
 ### How to Download the Executable
-* Go to the latest release:
+* Go to the latest release (v2.0.1):
      * https://github.com/mcrisler/CS690-FinalProject-PartyList/releases
 * Navigate to and download the executable called `PartyListProject.1.zip`
 * Unzip it in your local
