@@ -1,5 +1,5 @@
 # PartyList User Documentation 
-### Welcome to PartyList! Effortlessly manage your guest list, track RSVPs, plus-ones, and dietary needs — let us handle the logistics, so you can focus on the fun of throwing an unforgettable party!
+**Welcome to PartyList! Effortlessly manage your guest list, track RSVPs, plus-ones, and dietary needs — let us handle the logistics, so you can focus on the fun of throwing an unforgettable party!**
 
 ## Getting Started with PartyList
 ### Running the PartyList Application
