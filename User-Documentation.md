@@ -3,7 +3,7 @@
 
 ## Getting Started with PartyList
 ### Running the PartyList Application
-* If you need help figuring out how to run PartyList locally, navigate to the [deployment documentation](https://github.com/mcrisler/CS690-FinalProject-PartyList/wiki/Deployment-Documentation) to see a step-by-step guide.
+* If you need help figuring out how to run PartyList locally, navigate to the [Deployment Documentation](https://github.com/mcrisler/CS690-FinalProject-PartyList/wiki/Deployment-Documentation) to see a step-by-step guide.
 
 ## Main Menu
 * After successfully launching the PartyList, you will see the complete party list along with the 4 menu options:
@@ -15,11 +15,11 @@
 ## Adding a New Guest
 * To add someone new to the Party List, select the `Add New Guest` menu option
 * From here, you will be prompted to enter the following information for the new guest:
-     * Enter first and last name
-     * Enter RSVP Status
-     * Enter Dietary Preference
-     * Enter Plus-One Status
-* Here is an example:
+     * First and Last Name
+     * RSVP Status
+     * Dietary Preference
+     * Plus-One Status
+* Example of adding a new guest:
 * ![image](https://github.com/user-attachments/assets/1fd650ad-8c2a-4bb9-80fc-9e1bd11aca6e)
 * **NOTICE** - If they haven't RSVPed, leave blank, and the program will fill all three columns with `---` (as shown with 'Second Person' in first image). If you enter 'no' to RSVP, the program will fill all three columns with `no` (as shown with 'Fifth Person' in the first image). If you enter 'yes' to RSVP but do not know the answer for the next columns, leave them blank, and they will be filled with `---`.
      * Select either `Add Another Guest` or `DONE` to return to the main menu
