@@ -1,4 +1,5 @@
-This document is to show how to run and use a running application.
+## User Documentation for Party List
+Welcome to PartyList! Effortlessly manage your guest list, track RSVPs, plus-ones, and dietary needs — let us handle the logistics, so you can focus on the fun of throwing an unforgettable party!
 
 ### Run the application
 * You can follow the steps in the [deployment documentation](https://github.com/mcrisler/CS690-FinalProject-PartyList/wiki/Deployment-Documentation) to see how to run the application locally.
