@@ -44,7 +44,7 @@
 * After entering all the information, you will be prompted to select either `Edit Another Guest` or `DONE` to return to the main menu
      * ![image](https://github.com/user-attachments/assets/24a3e57b-3ad0-47aa-9327-87321a28beeb)
 * Once you return to the main menu, you will be able to see the updated guest(s) and their information on the Party List
-     * ![image](https://github.com/user-attachments/assets/d0097ff4-2011-47fa-9e6c-0f88b1e1ede0)
+     * ![image](https://github.com/user-attachments/assets/74013e59-211a-434b-8529-58c160ffb610)
 
 
 * Select `Remove Guest` to delete a guest from the list
