@@ -1,4 +1,4 @@
-## User Documentation for Party List
+# User Documentation for Party List
 Welcome to PartyList! Effortlessly manage your guest list, track RSVPs, plus-ones, and dietary needs — let us handle the logistics, so you can focus on the fun of throwing an unforgettable party!
 
 ### Run the application
