@@ -46,20 +46,23 @@
 * Once you return to the main menu, you will be able to see the updated guest(s) and their information on the Party List
      * ![image](https://github.com/user-attachments/assets/74013e59-211a-434b-8529-58c160ffb610)
 
-
-* Select `Remove Guest` to delete a guest from the list
+## Remove Guest
+**Follow these steps to remove a guest from the Party List:**
+* First, select the `Remove Guest` menu option:
      * ![image](https://github.com/user-attachments/assets/da6dd8d6-d189-4ce1-89ad-9daaabcbe61d)
-     * Enter guest first and last name
-     * NOTICE - If the name is not found in the Party List, you will be prompted to try again
+* From here, you will be prompted to enter the guest's first and last name:
+     * NOTICE - If the name is not found in the Party List, you will be prompted to re-enter their name
      * ![image](https://github.com/user-attachments/assets/bde5ccda-ca1d-44b2-a775-a284a1d6c33a)
-     * Select either `Remove Another Guest` or `DONE` to return to the main menu
+* After entering the guest's name, you will be prompted to select either `Remove Another Guest` or `DONE` to return to the main menu
      * ![image](https://github.com/user-attachments/assets/cf617b9f-9164-48cf-8e6a-cb5d71b2f3ca)
-     * Program will remove the guest(s) and their info from the Party List
+* Once you return to the main menu, you will see the guest(s) you entered and their information have been removed from the Party List
      * ![image](https://github.com/user-attachments/assets/024d4a03-4dd5-43b8-9b5d-c2ff0ab5cfed)
 
-* Select `EXIT` to close the Party List and end the program
+## Exit PartyList
+**Follow this step to exit the PartyList application:**
+* To end the PartyList program, select the `EXIT` menu option
      * ![image](https://github.com/user-attachments/assets/f5b5a44e-930f-48bf-ab91-540d12a17f75)
-     * The program will close the Party List
+* From here, the PartyList will close
      * ![image](https://github.com/user-attachments/assets/5e6c4719-641e-4c53-b063-e3fea0853e61)
 
 
