@@ -2,7 +2,7 @@
 **Welcome to PartyList! Effortlessly manage your guest list, track RSVPs, plus-ones, and dietary needs — let us handle the logistics, so you can focus on the fun of throwing an unforgettable party!**
 
 ## Getting Started with PartyList
-### Running the PartyList Application
+**Running the PartyList Application:**
 * If you need help figuring out how to run PartyList locally, navigate to the [Deployment Documentation](https://github.com/mcrisler/CS690-FinalProject-PartyList/wiki/Deployment-Documentation) to see a step-by-step guide.
 
 ## Main Menu
@@ -31,10 +31,12 @@
 ## Edit Guest
 **Follow these steps to edit the information of a current guest on the Party List:**
 * First, select the `Edit Guest` menu option
-     * ![image](https://github.com/user-attachments/assets/f31029b4-9cc2-4c91-a046-7c7eef702abf)
-     * Enter first and last name
-     * NOTICE - If the guest is not found in the Party List, you will be prompted to try again
-     * If the guest is found in the Party List, their current info will be displayed
+* ![image](https://github.com/user-attachments/assets/f31029b4-9cc2-4c91-a046-7c7eef702abf)
+* From here, you will be prompted to enter the guest's first and last name
+     * **NOTICE** - If the guest is not found in the Party List, you will be prompted to try again
+* If the guest is found in the Party List, their current information will be displayed:
+* ![image](https://github.com/user-attachments/assets/f48b9a29-48b3-433e-86a8-ab23e972c669)
+
      * Enter updated RSVP Status (Re-enter same answer if no change)
      * Enter updated Dietary Preference (Re-enter same answer if no change)
      * Enter updated Plus-One Status (Re-enter same answer if no change)
