@@ -26,7 +26,7 @@
 * After entering the new guest information, you will be asked to select either `Add Another Guest` or `DONE` to return to the main menu
 * ![image](https://github.com/user-attachments/assets/f07e5cb3-3f68-44d2-b372-78ee792fff78)
 * Once you return to the main menu, you will be able to see the new guest(s) and their information on the Party List
-* ![image](https://github.com/user-attachments/assets/2e679cd0-c21a-4188-88c9-749972b4ab4a)
+* ![image](https://github.com/user-attachments/assets/d94078c1-8fbc-463f-8cfb-a9110a4e2aec)
 
 ## Edit Guest
 **Follow these steps to edit the information of a current guest on the Party List:**
