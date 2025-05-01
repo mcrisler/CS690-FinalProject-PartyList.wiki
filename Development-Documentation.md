@@ -15,7 +15,7 @@ git clone
 * Run the test command
      * `dotnet test` - If the tests pass, you have successfully set up the development environment
      * A successful test should look like this:
-     * ![image](https://github.com/user-attachments/assets/79b87ac2-3c45-41b7-81cc-f4f1b357e375)
+       ![image](https://github.com/user-attachments/assets/79b87ac2-3c45-41b7-81cc-f4f1b357e375)
 
 
 ### Running
