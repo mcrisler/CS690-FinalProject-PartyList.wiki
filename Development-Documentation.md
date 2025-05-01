@@ -20,6 +20,9 @@ git clone
      * `cd PartyListProject.1` -  Change directory into the solution
      * `cd PartyList` - Change directory into the project
      * `dotnet run`
+     * You should then see the main menu of the application:
+     ![firstproj](https://github.com/user-attachments/assets/777ccf1b-e5fb-47eb-8cc6-6d62ecf485a6)
+
 
 ### Development
 The repository is protected, so you can not directly commit to the main branch. Please follow these steps to contribute to the project:
