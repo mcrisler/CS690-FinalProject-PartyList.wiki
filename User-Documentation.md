@@ -19,7 +19,7 @@
      * Enter RSVP Status
      * Enter Dietary Preference
      * Enter Plus-One Status
-* Here is an example:
+* Here is an example:\n
 ![image](https://github.com/user-attachments/assets/1fd650ad-8c2a-4bb9-80fc-9e1bd11aca6e)
 * NOTICE - If they haven't RSVPed, leave blank, and the program will fill all three columns with `---` (as shown with 'Second Person' in first image). If you enter 'no' to RSVP, the program will fill all three columns with `no` (as shown with 'Fifth Person' in the first image). If you enter 'yes' to RSVP but do not know the answer for the next columns, leave them blank, and they will be filled with `---`.
      * Select either `Add Another Guest` or `DONE` to return to the main menu
