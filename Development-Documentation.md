@@ -4,7 +4,7 @@ This document is about how to replicate the development environment for this pro
 * Install .NET SDK Version 8 from the official page [.NET SDK](https://dotnet.microsoft.com/en-us/download/visual-studio-sdks) or through packages in your Linux distro
 * Install Git from the official page Git [GIT](https://git-scm.com/) or through packages in your Linux distro
 
-### Clone the repository in your local
+### Clone the Repository in Your Local
 * Run the following command to clone it in your local environment
 git clone 
      * `https://github.com/mcrisler/CS690-FinalProject-PartyList.git`
